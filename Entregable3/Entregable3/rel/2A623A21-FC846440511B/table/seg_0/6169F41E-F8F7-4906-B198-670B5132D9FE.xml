@@ -1,0 +1,78 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6169F41E-F8F7-4906-B198-670B5132D9FE" name="Cuenta_Lealtad">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>E903CB12-71FB-5A47-584B-0D57332ABBF0</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="puntos_acumulados" id="CB5E3F49-7C0A-6E95-E301-C68BB4EE602B">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>25FFCCCB-6E81-C17E-B860-C14B8297CB4B</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_ult_mov" id="125CAFF2-47EF-D1CA-4874-CC7BF40EC06D">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>F11D1246-044A-A767-5402-30BDE9649DCB</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Cliente_id_cliente" id="B0F32D32-7275-889C-7EC2-B98C4CB33D27">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>4BCCF7C4-EDF4-01C7-7042-7F0F888DCA40</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2325C25E-A477-41F6-C266-EC86E63703BC" referredColumn="0C677D62-38BC-4368-4281-486C3DBCE806"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EC24CE13-011B-3FD2-FD41-15F9FFEF34ED" name="Cuenta_Lealtad_PK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>B5CAD0CB-C00E-B7A7-658A-EC1AF7361D1F</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B0F32D32-7275-889C-7EC2-B98C4CB33D27"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="262BDC41-4A9E-D3E4-9197-F1740BBFC4B6" name="Cuenta_Lealtad_Cliente_FK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:25 UTC</createdTime>
+<generatorID>F18B0884-8334-D8CF-F8DA-6A54A31DF1C5</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B0F32D32-7275-889C-7EC2-B98C4CB33D27"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

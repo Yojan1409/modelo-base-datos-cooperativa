@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3B039657-62B7-CADF-7D2D-63BEA92BDC10" name="Categoria">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>8DF5772E-CD74-DD7F-24EA-374B28DA7AC6</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_categoria" id="E5B71D25-EA1F-D9DA-C475-F2D16699FD8D">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>D727BA04-6813-EBFB-A00C-09BC03B5DC50</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="A98C82F6-E5C3-F587-7969-EB5D9C8069FD">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>169583F6-5527-2EC8-EE53-3D70C9A7EA50</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descripcion" id="968CC778-233B-1C36-0363-11B1ECBB933D">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>BCBB11CE-AD36-AC2D-3471-F27232DC8BCE</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="68F17A17-3D61-8249-B59D-96D8B58F1570" name="Categoria_PK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>5EB47953-23D7-BE49-B3F9-A8035D93D5AE</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E5B71D25-EA1F-D9DA-C475-F2D16699FD8D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

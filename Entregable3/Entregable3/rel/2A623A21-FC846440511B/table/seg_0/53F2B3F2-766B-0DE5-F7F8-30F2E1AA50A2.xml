@@ -1,0 +1,120 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="53F2B3F2-766B-0DE5-F7F8-30F2E1AA50A2" name="Detalle_Pedido">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>EB6B1B83-D630-8002-850E-BBE09D586617</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_detalle" id="C918AAFD-3FFF-1C9F-8906-D02904678B3D">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>DAF76E50-A41E-BCD4-200D-CA248192E1F2</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<ownDataTypeParameters>,12,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cantidad" id="38CFA792-611E-FBA6-2131-61D9CC84FDD8">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>C779F43F-1540-2A09-27C6-8CD446E2AF4D</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="precio_unit" id="4C496D72-4C35-E3A6-FE06-D2714B034871">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>FEE2B0D1-94B0-1F75-B787-C74C701681AD</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,12,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Pedido_id_pedido" id="0FE105D5-0FBD-B487-C091-B94988D3CFB4">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>5DC084B2-082F-B21D-F6D5-BE90C3106C6B</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A089C236-7325-A257-8736-43BA3AB617E7" referredColumn="8F1F325B-19DD-049A-D2FC-5D576B89023F"/>
+</associations>
+</Column>
+<Column name="Producto_id_producto" id="E926A32F-88F6-CC47-58BC-D61BA3413855">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>7C4F7EFE-5B6A-4ECB-F4AB-0050A06FC859</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DE6E1921-3CC3-8B2F-7C4D-0E5B748DAF82" referredColumn="A09CEB64-6EF3-ED5F-3B5F-6A6022C3732B"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="33F63B00-CBDD-58A8-40FA-2D86744D382C" name="Detalle_Pedido_PK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>7A71ACCF-EBA8-752B-485B-EF34CE7997E8</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C918AAFD-3FFF-1C9F-8906-D02904678B3D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B20D64CF-800C-3D62-5258-2AD8DC8F7E61" name="Detalle_Pedido_Pedido_FK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:25 UTC</createdTime>
+<generatorID>05024ED9-2F58-6142-2096-43357A514713</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0FE105D5-0FBD-B487-C091-B94988D3CFB4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9E905577-FD1C-23FB-3F52-79853449CCA9" name="Detalle_Pedido_Producto_FK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:25 UTC</createdTime>
+<generatorID>74B79F4C-B6E5-FDF6-C30E-D9BF8016D6F9</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E926A32F-88F6-CC47-58BC-D61BA3413855"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

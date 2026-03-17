@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3C87C624-EE4B-2177-3C5E-AA761777F299" name="Metodo_Envio">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>A55A71DF-51CB-AD95-4DD1-4C9704C55AF7</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_envio" id="3C1CE001-0362-3E5C-7B20-8109D4728E6C">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>4F8D4201-8439-4609-02AD-BEA9AD070490</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="A4D0CCC4-BADE-19E9-E012-AA46D3934CB8">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>7249032C-04F8-E151-56E1-130B3ADD8B8C</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="costo_base" id="4CEFA11E-CD14-8E79-D4A6-F78155C75BB9">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>A03934EF-8367-6E7C-B0F2-204A7D611C91</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,8,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="596BC6DF-B4B5-E353-544A-009375DB85E8" name="Metodo_Envio_PK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>A07005B3-18D6-4E50-0038-7D5E7F43E9B8</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3C1CE001-0362-3E5C-7B20-8109D4728E6C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

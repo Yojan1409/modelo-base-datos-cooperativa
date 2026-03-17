@@ -1,0 +1,120 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0BFABAE9-7F9E-FB33-8319-72EFBE913083" name="Producto">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 03:13:58 UTC</createdTime>
+<ownerDesignName>Entregable3</ownerDesignName>
+<engineerTo>
+<item key="2A623A21-5AE6-2BFC-8626-FC846440511B" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_producto" id="B57A9073-213F-2745-8F4E-0A58552C04FF">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 03:14:09 UTC</createdTime>
+<ownerDesignName>Entregable3</ownerDesignName>
+<engineerTo>
+<item key="2A623A21-5AE6-2BFC-8626-FC846440511B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="CF93464D-59BA-6BBF-7406-7439BAEA0BA2">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 03:14:28 UTC</createdTime>
+<ownerDesignName>Entregable3</ownerDesignName>
+<engineerTo>
+<item key="2A623A21-5AE6-2BFC-8626-FC846440511B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="descripcion" id="D053F3FD-0A4E-72D2-DB5E-F115E107B2CB">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 03:14:49 UTC</createdTime>
+<ownerDesignName>Entregable3</ownerDesignName>
+<engineerTo>
+<item key="2A623A21-5AE6-2BFC-8626-FC846440511B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500</dataTypeSize>
+<ownDataTypeParameters>500,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="precio_unit" id="DB473050-632B-41C7-C8F3-5BBA49C31F7A">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 03:15:05 UTC</createdTime>
+<ownerDesignName>Entregable3</ownerDesignName>
+<engineerTo>
+<item key="2A623A21-5AE6-2BFC-8626-FC846440511B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,12,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_categoria" id="03DBA093-FCFF-8A5E-8BE1-0666FBDD4B55">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:26:25 UTC</createdTime>
+<generatorID>CC89F0A7-B3FC-BF4C-5C43-636FE6697970</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<engineerTo>
+<item key="2A623A21-5AE6-2BFC-8626-FC846440511B" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>D727BA04-6813-EBFB-A00C-09BC03B5DC50</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="proveedor_id" id="0A31B765-AAC1-59C2-5D46-7E6C450AEC04">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:35:53 UTC</createdTime>
+<generatorID>41716022-2CCB-9893-AE3A-ED6B59AA27A3</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<engineerTo>
+<item key="2A623A21-5AE6-2BFC-8626-FC846440511B" value="true"/>
+</engineerTo>
+<referedAttribute>5497F19B-A5BC-5BB7-3EA5-907D32C2E946</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="08C0AD8F-75E4-D39D-C962-F3659797773B" name="Producto PK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 03:14:15 UTC</createdTime>
+<ownerDesignName>Entregable3</ownerDesignName>
+<engineerTo>
+<item key="2A623A21-5AE6-2BFC-8626-FC846440511B" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B57A9073-213F-2745-8F4E-0A58552C04FF</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

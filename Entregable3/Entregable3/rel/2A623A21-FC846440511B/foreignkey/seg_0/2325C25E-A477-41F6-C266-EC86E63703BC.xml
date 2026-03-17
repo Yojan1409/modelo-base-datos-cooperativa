@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2325C25E-A477-41F6-C266-EC86E63703BC" containerWithKeyObject="6169F41E-F8F7-4906-B198-670B5132D9FE" localFKIndex="262BDC41-4A9E-D3E4-9197-F1740BBFC4B6" name="Cuenta_Lealtad_Cliente_FK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:25 UTC</createdTime>
+<generatorID>F18B0884-8334-D8CF-F8DA-6A54A31DF1C5</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<referredTableLongName>Cliente</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>7CE764EE-A837-3110-08D4-808B509917B9</referredTableID>
+<keyObject>923B9F48-806A-8501-5BE2-035EB2096768</keyObject>
+<referredKeyID>923B9F48-806A-8501-5BE2-035EB2096768</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_cliente</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

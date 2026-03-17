@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BD7088F5-A51F-3476-AB9F-8EA2F2E4CABE" name="Inventario">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>EBD2D9D0-02B7-D1E6-4D0C-635A55E4BA97</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_inventario" id="67DC781B-97A5-EEB9-44C2-E07DC27A7A91">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>E899C15C-4243-2FEF-BF24-657031792759</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cantidad" id="5CCBB7C6-F1F3-2D6B-91E7-F3BCDACD2271">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>38793AC3-45C6-5EAA-BFE9-E4EA4C4F7509</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ultimo_mov" id="E46D0B53-C57C-74B9-F51C-E287E796081A">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>0D9553A0-DA89-FCA1-868C-07EEB2FF1760</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Producto_id_producto" id="9EA99282-A133-2D22-B64F-3966EEDEFA98">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>59F10DF2-D80B-111B-2447-D1D8241673FA</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B4C799D6-D03D-16FE-FD31-A35924E828FB" referredColumn="A09CEB64-6EF3-ED5F-3B5F-6A6022C3732B"/>
+</associations>
+</Column>
+<Column name="Bodega_id_bodega" id="2577F79B-5DFF-2F67-0349-B9A5BE9D2151">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>7211C107-50FF-B3CA-8A80-3B00A1D66834</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4C31DBEB-061D-4BC3-A35A-7FFA8DBBDF7C" referredColumn="C7AAB4FD-344A-C0F8-F56D-231229804E9D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1762EC77-1052-9394-51A9-A3CA8A5BB088" name="Inventario_PK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:24 UTC</createdTime>
+<generatorID>A2B59291-FE95-B688-87D1-BD03655E1C0B</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="67DC781B-97A5-EEB9-44C2-E07DC27A7A91"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EC2E5EAB-81CB-1C48-7B2F-ADA739F2EC8A" name="Inventario_Producto_FK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:25 UTC</createdTime>
+<generatorID>1D5A846B-F546-6195-4F51-894507E680C9</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9EA99282-A133-2D22-B64F-3966EEDEFA98"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="84B4240B-0706-D98B-61D3-6492EAB997AF" name="Inventario_Bodega_FK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:25 UTC</createdTime>
+<generatorID>B5AD2D34-CC37-5E0E-F22D-A5B4D1F61692</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2577F79B-5DFF-2F67-0349-B9A5BE9D2151"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

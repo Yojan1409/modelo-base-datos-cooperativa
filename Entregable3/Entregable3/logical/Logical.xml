@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="3DA4B867-B286-BCCE-D7AB-0C4E90D41583" mainViewID="31257243-9E07-1A0A-F99C-90068F7ACFE9">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-12 16:12:12 UTC</createdTime>
+<ownerDesignName>Entregable3</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="026FBEF0-65A5-DCAD-B54F-E0ED6E4ACF0F" containerWithKeyObject="3D6D584D-9197-6729-F3B9-30FCD8563520" localFKIndex="47E2A617-569A-BC96-0F32-E306DBEF3E0A" name="Pedido_Metodo_Envio_FK">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-13 04:46:25 UTC</createdTime>
+<generatorID>EC858EDF-2EFC-7F2F-FE3E-40BC6E959042</generatorID>
+<ownerDesignName>Entregable3</ownerDesignName>
+<referredTableLongName>Metodo_Envio</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>3C87C624-EE4B-2177-3C5E-AA761777F299</referredTableID>
+<keyObject>596BC6DF-B4B5-E353-544A-009375DB85E8</keyObject>
+<referredKeyID>596BC6DF-B4B5-E353-544A-009375DB85E8</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_envio</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

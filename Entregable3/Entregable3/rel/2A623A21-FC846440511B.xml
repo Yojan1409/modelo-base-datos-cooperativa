@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="2A623A21-5AE6-2BFC-8626-FC846440511B" mainViewID="0C32EF09-7CA5-B24B-95EA-2694B8BA2037">
+<createdBy>Yojan</createdBy>
+<createdTime>2025-05-12 16:12:29 UTC</createdTime>
+<ownerDesignName>Entregable3</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>32076570-2523-435C-2E92-BF29817DFF70</selectedRDBMSSite>
+</relationalModel>
